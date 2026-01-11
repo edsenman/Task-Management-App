@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskPro | Professional Task Manager</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header class="app-header">
+        <h1><i class="fas fa-check-circle"></i> TaskPro</h1>
+        <p class="subtitle">Organize your daily goals.</p>
+    </header>
+
+    <div class="input-group">
+        <input type="text" id="taskInput" placeholder="What needs to be done?" autocomplete="off">
+        <input type="date" id="dateInput" aria-label="Due Date">
+        <button id="addBtn" aria-label="Add Task"><i class="fas fa-plus"></i></button>
+    </div>
+
+    <div class="search-group">
+        <i class="fas fa-search search-icon"></i>
+        <input type="text" id="searchInput" placeholder="Search tasks...">
+    </div>
+
+    <div class="controls">
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="pending">Pending</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+        <button id="clearBtn" class="clear-btn">Clear All</button>
+    </div>
+
+    <ul id="taskList"></ul>
+    
+    <div class="status-bar">
+        <span id="taskCount">You have 0 pending tasks</span>
+    </div>
+
+    <div id="toastContainer" class="toast-container"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
